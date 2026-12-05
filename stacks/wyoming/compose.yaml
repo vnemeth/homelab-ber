@@ -2,7 +2,7 @@ services:
   # Speech to text for Home Assistant's Assist
   whisper:
     # No version-line tag is published, so this is an exact release, updated deliberately
-    image: rhasspy/wyoming-whisper:3.8.1
+    image: rhasspy/wyoming-whisper:3.10.1
     restart: unless-stopped
     # distil-medium.en: small-int8 misheard words, e.g. "radio" as "video", and
     # medium-int8 heard them but took about 3 s per command. The distilled English-only
@@ -20,7 +20,7 @@ services:
   # Text to speech
   piper:
     # No version-line tag is published, so this is an exact release, updated deliberately
-    image: rhasspy/wyoming-piper:2.5.2
+    image: rhasspy/wyoming-piper:2.5.5
     restart: unless-stopped
     command: --voice en_US-lessac-medium
     ports:
